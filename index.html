@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Wattoo PVC Door & Windows</title>
-<meta name="claude:search" content="A digital business card and one-page website for Wattoo PVC Door & Windows, a wholesale door and window dealer. A carved wooden door on a lamp-lit porch swings open to show a scannable contact card, and a spotlit showroom row lets visitors view doors against different wall colours. Visitors can call, message on WhatsApp, browse doors by material, search 79 door designs by article number, look at photos and send a size enquiry. Deep teal and gold, in English and Urdu.">
+<meta name="claude:search" content="A digital business card and one-page website for Wattoo PVC Door & Windows, a wholesale door and window dealer. A carved wooden door on a lamp-lit porch swings open to show a scannable contact card, and a spotlit showroom row lets visitors view doors against different wall colours. Visitors can call, message on WhatsApp, browse doors by material, search 79 door designs by article number, look at window and frame photos and send a size enquiry. Deep teal and gold, in English and Urdu.">
 <meta name="theme-color" content="#04282b">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="PVC, fibre, glass, aluminium and steel doors and windows. Wholesale dealer, Wattoo Chowk, Chunian. 0300-6549434">
@@ -47,7 +47,7 @@ header>a{display:flex;align-items:center;gap:12px}header>a b{font:400 23px/1.2 M
 </style>
 <header>
   <a href="#top" aria-label="Wattoo PVC Door & Windows"><img src="img/logo.png" width="54" height="54" alt=""><b data-ur="وٹو ڈورز">Wattoo Doors</b></a>
-  <nav><a href="#make" data-ur="ہمارا کام">What we make</a><a href="#designs" data-ur="ڈیزائن">Designs</a><a href="#enquiry" data-ur="سائز بھیجیں">Send your size</a><a href="#visit" data-ur="پتہ">Visit</a></nav>
+  <nav><a href="#make" data-ur="ہمارا کام">What we make</a><a href="#designs" data-ur="ڈیزائن">Designs</a><a href="#windows" data-ur="کھڑکیاں">Windows</a><a href="#enquiry" data-ur="سائز بھیجیں">Send your size</a><a href="#visit" data-ur="پتہ">Visit</a></nav>
   <button id="lang" type="button" lang="ur">اردو</button>
 </header>
 
@@ -187,6 +187,25 @@ figcaption{padding-top:10px;font-size:16px;line-height:1.45}:lang(ur) figcaption
 </section>
 
 <style>
+.wins{background:linear-gradient(#07474b,#0f6b6e);color:#fff}.wins .top p{color:#d5e6e5}
+.wins h3{font:400 27px/1.3 Marcellus,Georgia,serif;color:var(--gold);margin:0 0 16px}:lang(ur) .wins h3{font:700 22px/2 "Noto Nastaliq Urdu",serif}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);grid-auto-flow:dense}.shots+h3{margin-top:44px}
+.shots button{border:0;padding:0;background:none;color:inherit;font:600 16px/1.4 Archivo,"Noto Nastaliq Urdu",Arial,sans-serif;text-align:start;cursor:pointer;display:flex;flex-direction:column}
+:lang(ur) .shots button{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
+.shots img{width:100%;height:clamp(150px,22vw,270px);object-fit:cover;margin-bottom:8px;box-shadow:0 8px 20px #0005;transition:translate .25s}.shots button:hover img{translate:0 -6px}
+.shots .wide{grid-column:span 2}.shots [data-z="7"] img{object-position:50% 0}
+#zoom{width:min(94vw,900px)}#zoom>div{display:grid;gap:14px;padding:18px}#zimg{display:block;margin:0 auto;max-width:100%;max-height:66dvh;width:auto;height:auto}#ztitle{font-size:26px;text-align:center}
+.zacts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}#zoom .btn:not(.go){background:none;border-color:#fff;color:#fff}#zoom .btn:not(.go):hover{background:#fff;color:#04282b}
+@media(max-width:640px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots img{height:42vw}.shots .wide img{height:56vw}.zacts .go{flex:1 1 100%}.zacts .btn:not(.go){flex:1 1 90px;padding-inline:8px}}
+</style>
+<section class="band wins" id="windows">
+  <div class="top"><h2 data-ur="کھڑکیاں، چوکھٹ اور پینل">Windows, frames and panels</h2><p data-ur="تصویر بڑی دیکھنے کیلئے اس پر ٹیپ کریں، پھر واٹس ایپ پر ریٹ پوچھیں۔">Tap a photo to see it larger, then ask for a rate on WhatsApp.</p></div>
+  <h3 data-ur="کھڑکیاں">Windows</h3><div class="shots" id="sw"></div>
+  <h3 data-ur="دروازے، چوکھٹ اور پینل">Doors, frames and panels</h3><div class="shots" id="sf"></div>
+</section>
+<dialog id="zoom" aria-labelledby="ztitle"><div><img id="zimg" alt=""><h2 id="ztitle"></h2><div class="zacts"><a class="btn go" id="zgo" target="_blank" rel="noopener" href="https://wa.me/923006549434" data-ur="واٹس ایپ پر ریٹ پوچھیں">Ask the rate on WhatsApp</a><button class="btn" id="zprev" type="button" data-ur="پچھلا">Previous</button><button class="btn" id="znext" type="button" data-ur="اگلا">Next</button><button class="btn" id="zclose" type="button" data-ur="بند کریں">Close</button></div></div></dialog>
+
+<style>
 .ask{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:stretch}
 form{display:grid;gap:22px;margin-top:26px}fieldset{border:0;margin:0;padding:0}legend,.lab{font-weight:700;padding:0;margin-bottom:8px;display:block}
 .opts{display:flex;flex-wrap:wrap;gap:8px}.opts label{position:relative}
@@ -244,6 +263,9 @@ const $=i=>document.getElementById(i),root=document.documentElement;
 const T='0300-6549434';
 // One entry per catalogue page, in order: article number, style. Pictures are d/01.jpg to d/79.jpg.
 const doors=[["061","m"],["044","p"],["097","c"],["011","c"],["020","m"],["02","c"],["014","c"],["04","c"],["025","c"],["065","m"],["080","p"],["001","c"],["032","m"],["040","c"],["036","c"],["017","m"],["073","p"],["086","c"],["09","c"],["022","p"],["064","p"],["078","p"],["07","c"],["0180","m"],["06","c"],["081","m"],["0105","c"],["0150","c"],["024","m"],["051","c"],["060","m"],["085","c"],["070","c"],["090","m"],["015","m"],["055","m"],["102","m"],["018 (page 38)","p"],["066","m"],["010","c"],["016","m"],["026","c"],["03","c"],["0123","m"],["05","c"],["013","m"],["008","c"],["046","m"],["050","m"],["048","m"],["030","p"],["067","c"],["029","c"],["019","c"],["088","m"],["0100","c"],["075","c"],["012","p"],["092","m"],["082","c"],["039","p"],["047","c"],["076","m"],["099","m"],["077","m"],["033","p"],["027","c"],["038","c"],["0122","c"],["0132","m"],["0109","c"],["0160","c"],["018 (page 73)","m"],["069","m"],["0111","c"],["095","m"],["021","p"],["042","c"],["028","c"]];
+// Windows, frames and panels: group, English and Urdu caption. Pictures are w/01.jpg to w/13.jpg.
+const photos=[["w","Four-panel window with grid bars","چار پلوں والی جالی دار کھڑکی"],["w","Wide window with opening side panels","بڑی کھڑکی، دونوں سائیڈ پل کھلنے والے"],["w","Two-panel sliding window, dark glass","دو پلوں والی سلائیڈنگ کھڑکی، ڈارک شیشہ"],["w","Two-panel window with grid bars","دو پلوں والی جالی دار کھڑکی"],["w","White window with tinted glass","سفید کھڑکی، ٹنٹڈ شیشہ"],["w","White sliding window","سفید سلائیڈنگ کھڑکی"],["w","Inside a window frame: chambers and glass","کھڑکی کے فریم کا اندرونی حصہ"],["f","Three-panel door, wood finish","تین پینل والا دروازہ، لکڑی جیسا فنش"],["f","Wood-look panels","لکڑی جیسے پینل"],["f","Wood-look frame channel","لکڑی جیسا فریم چینل"],["f","Solid frame, cut end","ٹھوس چوکھٹ، کٹا ہوا سرا"],["f","Solid brown frame","ٹھوس براؤن چوکھٹ"],["f","Frame profiles","فریم پروفائل"]];
+let zat=0;const zpic=i=>`w/${String(i+1).padStart(2,'0')}.jpg`;
 const styles={all:['All','سب'],c:['Carved','نقش و نگار'],m:['Modern lines','ماڈرن لائنیں'],p:['Panels','پینل']};
 const best=['06','03','044','064','0105','085','090','0123','070','024','0109','080'].map(a=>doors.findIndex(d=>d[0]==a));
 const walls=[['#f4f1ea','Off white'],['#cfe6ef','Sky blue'],['#d9c3a0','Sand'],['#9fb59a','Sage'],['#b9bfc4','Grey'],['#2f3d49','Slate']];
@@ -297,7 +319,10 @@ function say(){
  $('row').innerHTML=Object.entries(mats).map(([k,m])=>`<a href="#enquiry" data-m="${k}">${art(k,36,84)}<div><b>${L(m)}</b>${m[ur?3:2]}</div></a>`).join('');
  for(const[o,s]of[[styles,'o-style'],[types,'o-type'],[mats,'o-mat']])for(const k in o)$(s+'-'+k).nextElementSibling.textContent=L(o[k]);
  $('find').placeholder=ur?'آرٹیکل نمبر':'Article number';
- hint();calc();grid();floor()}
+ hint();calc();grid();shots();floor()}
+function shots(){for(const[id,g]of[['sw','w'],['sf','f']])$(id).innerHTML=photos.map((p,i)=>p[0]!=g?'':`<button type="button" data-z="${i}"${i==0||i==8||i==12?' class="wide"':''}><img src="${zpic(i)}" loading="lazy" alt=""><span>${p[ur?2:1]}</span></button>`).join('')}
+function zoom(k){zat=(k+photos.length)%photos.length;const p=photos[zat],t=p[ur?2:1];$('zimg').src=zpic(zat);$('zimg').alt=t;$('ztitle').textContent=t;
+ $('zgo').href='https://wa.me/923006549434?text='+encodeURIComponent(ur?`السلام علیکم، مجھے اس کا ریٹ چاہیے: ${t} (تصویر ${zat+1})`:`Assalam o alaikum, please send me a rate for: ${t} (photo ${zat+1})`)}
 function grid(){
  const s=pick('o-style'),q=$('find').value.trim().toLowerCase();
  shown=doors.map((d,i)=>i).filter(i=>(s=='all'||doors[i][1]==s)&&doors[i][0].includes(q));
@@ -324,6 +349,10 @@ $('walls').innerHTML=walls.map((w,i)=>`<button type="button" data-w="${i}" aria-
 $('walls').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('room').style.setProperty('--wall',walls[b.dataset.w][0]);for(const x of $('walls').children)x.setAttribute('aria-pressed',x==b)};
 $('o-style').addEventListener('input',()=>{full=false;grid()});$('find').addEventListener('input',grid);$('all').onclick=()=>{full=true;grid()};
 $('grid').onclick=e=>{const b=e.target.closest('button');if(b){look(shown.indexOf(+b.dataset.i));$('box').showModal()}};
+$('windows').onclick=e=>{const b=e.target.closest('button');if(b){zoom(+b.dataset.z);$('zoom').showModal()}};
+$('zprev').onclick=()=>zoom(zat-1);$('znext').onclick=()=>zoom(zat+1);$('zclose').onclick=()=>$('zoom').close();
+$('zoom').onclick=e=>{if(e.target==$('zoom'))$('zoom').close()};
+$('zoom').onkeydown=e=>{if(e.key=='ArrowLeft')zoom(zat-1);if(e.key=='ArrowRight')zoom(zat+1)};
 $('bprev').onclick=()=>look(at-1);$('bnext').onclick=()=>look(at+1);$('bclose').onclick=()=>$('box').close();
 $('box').onclick=e=>{if(e.target==$('box'))$('box').close()};
 $('box').onkeydown=e=>{if(e.key=='ArrowLeft')look(at-1);if(e.key=='ArrowRight')look(at+1)};
