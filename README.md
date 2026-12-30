@@ -12,7 +12,7 @@ Settings > Pages > Source: "Deploy from a branch" > Branch: `main`, folder `/ (r
 
 - `index.html`: the whole page (text, styles and script)
 - `img/`: logo, door photos, contact QR code and the link preview picture
-- `w/`: 13 window, frame and panel photos, `01.jpg` to `13.jpg`; captions are the `photos` list in `index.html`
+- `w/`: 21 window, frame and door photos, `01.jpg` to `21.jpg` (doors also have a small copy such as `14t.jpg`); captions are the `photos` list in `index.html`
 - `d/`: the 79 catalogue doors, `01.jpg` to `79.jpg`, in catalogue page order
 
 ## Common changes
